@@ -4,4 +4,4 @@ Colis Tracker is a personal app that gathers the tracking of a user's parcels in
 
 The app is not intended for the general public: it is used by its developer with their own account.
 
-[Privacy policy](https://github.com/YOUR-USERNAME/colis-tracker/blob/main/PRIVACY.md)
+[Privacy policy](https://github.com/massiloche/colis-tracker/blob/main/PRIVACY.md)
